@@ -16,7 +16,9 @@ import time
 # Add parent to path so we can import logstat
 sys.path.insert(0, os.path.dirname(__file__))
 
-from logstat import build_report, deduplicate, parse_logs
+from dedup import deduplicate
+from logstat import parse_logs
+from report import build_report
 
 
 def run_benchmark(log_dir: str, runs: int = 5) -> dict:
